@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-22",
-  "whatsappUrl": "https://wa.me/966568666399?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%AC%D8%B2%20%D9%81%D9%86%D8%AF%D9%82",
+  "whatsappUrl": "https://wa.me/966568666399?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B1%D9%88%D8%B6%20%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%AF%D9%82",
   "promos": [
     {
       "badgeAr": "عرض موسم العمرة",
@@ -28,40 +28,40 @@
   ],
   "hotels": [
     {
-      "nameAr": "فنادق أبراج البيت",
-      "nameEn": "Abraj Al Bait Hotels",
-      "locAr": "مكة المكرمة • إطلالة الحرم",
-      "locEn": "Makkah • Haram View",
+      "nameAr": "فندق بولمان زمزم مكة",
+      "nameEn": "Pullman Zamzam Makkah",
+      "locAr": "مكة المكرمة • 5 نجوم",
+      "locEn": "Makkah • 5 Stars",
       "tagAr": "5 نجوم",
       "tagEn": "5 Stars",
-      "url": "https://www.yanabealhuda.com/cities/makkah"
+      "url": "https://www.yanabealhuda.com/hotels/zamzam-pullman-makkah"
     },
     {
-      "nameAr": "فنادق جبل عمر",
-      "nameEn": "Jabal Omar Hotels",
-      "locAr": "مكة المكرمة • خطوات للحرم",
-      "locEn": "Makkah • Steps to Haram",
+      "nameAr": "ساعة مكة فيرمونت",
+      "nameEn": "Makkah Clock Royal Tower",
+      "locAr": "مكة المكرمة • 5 نجوم",
+      "locEn": "Makkah • 5 Stars",
       "tagAr": "5 نجوم",
       "tagEn": "5 Stars",
-      "url": "https://www.yanabealhuda.com/cities/makkah"
+      "url": "https://www.yanabealhuda.com/hotels/makkah-clock-royal-tower-fairmont-hotel"
     },
     {
-      "nameAr": "فنادق المنطقة المركزية",
-      "nameEn": "Central Area Hotels",
-      "locAr": "المدينة المنورة • قرب النبوي",
-      "locEn": "Madinah • Near Nabawi",
+      "nameAr": "فندق كونراد مكة",
+      "nameEn": "Conrad Jabal Omar Makkah",
+      "locAr": "مكة المكرمة • 5 نجوم",
+      "locEn": "Makkah • 5 Stars",
       "tagAr": "5 نجوم",
       "tagEn": "5 Stars",
-      "url": "https://www.yanabealhuda.com/cities/madinah"
+      "url": "https://www.yanabealhuda.com/hotels/conrad-jabal-omar-makkah"
     },
     {
-      "nameAr": "منتجعات كورنيش جدة",
-      "nameEn": "Jeddah Corniche Resorts",
-      "locAr": "جدة • إطلالة البحر الأحمر",
-      "locEn": "Jeddah • Red Sea Front",
+      "nameAr": "فندق أنجم مكة",
+      "nameEn": "Anjum Hotel Makkah",
+      "locAr": "مكة المكرمة • 5 نجوم",
+      "locEn": "Makkah • 5 Stars",
       "tagAr": "5 نجوم",
       "tagEn": "5 Stars",
-      "url": "https://www.yanabealhuda.com/cities/jeddah"
+      "url": "https://www.yanabealhuda.com/hotels/anjum-hotel-makkah-%D9%81%D9%86%D8%AF%D9%82-%D8%A7%D9%86%D8%AC%D9%85-%D9%85%D9%83%D8%A9"
     }
   ]
 }
