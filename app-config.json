@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-22",
+  "whatsappUrl": "https://wa.me/966568666399?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%AC%D8%B2%20%D9%81%D9%86%D8%AF%D9%82",
+  "promos": [
+    {
+      "badgeAr": "عرض موسم العمرة",
+      "badgeEn": "Umrah Season",
+      "titleAr": "إقامات فاخرة قرب الحرمين",
+      "titleEn": "Luxury Stays Near Haramain",
+      "subAr": "أسعار خاصة للحجوزات المبكرة والمجموعات",
+      "subEn": "Special rates for early & group bookings",
+      "ctaAr": "استكشف العروض",
+      "ctaEn": "Explore Offers",
+      "url": "https://www.yanabealhuda.com/hotels"
+    },
+    {
+      "badgeAr": "احجز عبر واتساب",
+      "badgeEn": "WhatsApp Concierge",
+      "titleAr": "تأكيد فوري وخدمة VIP",
+      "titleEn": "Instant VIP Confirmation",
+      "subAr": "فريقنا يختار لك أفضل غرفة بأفضل سعر",
+      "subEn": "Our advisors find your ideal room & rate",
+      "ctaAr": "تحدث مع مستشارنا",
+      "ctaEn": "Chat with Us",
+      "url": "whatsapp"
+    }
+  ],
+  "hotels": [
+    {
+      "nameAr": "فنادق أبراج البيت",
+      "nameEn": "Abraj Al Bait Hotels",
+      "locAr": "مكة المكرمة • إطلالة الحرم",
+      "locEn": "Makkah • Haram View",
+      "tagAr": "5 نجوم",
+      "tagEn": "5 Stars",
+      "url": "https://www.yanabealhuda.com/cities/makkah"
+    },
+    {
+      "nameAr": "فنادق جبل عمر",
+      "nameEn": "Jabal Omar Hotels",
+      "locAr": "مكة المكرمة • خطوات للحرم",
+      "locEn": "Makkah • Steps to Haram",
+      "tagAr": "5 نجوم",
+      "tagEn": "5 Stars",
+      "url": "https://www.yanabealhuda.com/cities/makkah"
+    },
+    {
+      "nameAr": "فنادق المنطقة المركزية",
+      "nameEn": "Central Area Hotels",
+      "locAr": "المدينة المنورة • قرب النبوي",
+      "locEn": "Madinah • Near Nabawi",
+      "tagAr": "5 نجوم",
+      "tagEn": "5 Stars",
+      "url": "https://www.yanabealhuda.com/cities/madinah"
+    },
+    {
+      "nameAr": "منتجعات كورنيش جدة",
+      "nameEn": "Jeddah Corniche Resorts",
+      "locAr": "جدة • إطلالة البحر الأحمر",
+      "locEn": "Jeddah • Red Sea Front",
+      "tagAr": "5 نجوم",
+      "tagEn": "5 Stars",
+      "url": "https://www.yanabealhuda.com/cities/jeddah"
+    }
+  ]
+}
